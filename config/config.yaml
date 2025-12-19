@@ -1,0 +1,22 @@
+# Ergonnection configuration
+# Environment variables override these values (prefixed with ERGO_)
+
+node:
+  host: "127.0.0.1"
+  port: 9030
+  network: "mainnet"  # mainnet or testnet
+
+peer:
+  agent_name: "ergonnection-go"
+  peer_name: "ergonnection-go-client"
+  version: "5.0.24"
+
+logging:
+  level: "info"       # debug, info, warn, error
+  file: ""            # Empty means stdout only; set path for file logging
+  max_size_mb: 100    # Max size in MB before rotation
+  max_backups: 3      # Number of old log files to retain
+  max_age_days: 28    # Days to retain old log files
+  compress: true      # Compress rotated files
+
+
